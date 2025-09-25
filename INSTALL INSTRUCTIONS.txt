@@ -1,0 +1,7 @@
+Charlie Kirk Shirts & Hoodies - X1Studios (SheriffX1)
+
+This EUP is ADDON & Replace
+
+1) Drag and drop file 'x1charliekirk' into resources.
+2) Start 'x1charliekirk' in server.cfg
+3) Restart your server.
